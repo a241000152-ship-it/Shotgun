@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Gemini" version="24.7.17">
+  <diagram id="diagram-1" name="U4-E01 Casos de Uso">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;Sistema Rocket Launcher&lt;/b&gt;" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=10;fillColor=none;strokeColor=#1B2A4A;strokeWidth=2.5;fontSize=15;fontColor=#1B2A4A;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="240" y="40" width="780" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Usuario" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#1B2A4A;strokeWidth=2;fillColor=none;fontSize=14;fontStyle=1;fontColor=#1B2A4A;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="85" y="270" width="55" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Consultar compatibilidad&#10;de aplicación" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D9EBF7;strokeColor=#1F5F8B;strokeWidth=2;fontSize=13;fontStyle=1;fontColor=#102A43;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="300" y="110" width="225" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Evaluar recursos del&#10;dispositivo y nivel de API" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D9EBF7;strokeColor=#1F5F8B;strokeWidth=2;fontSize=13;fontStyle=1;fontColor=#102A43;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="710" y="95" width="250" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Informar ausencia de&#10;versión compatible" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F7E6E0;strokeColor=#8B3A2B;strokeWidth=2;fontSize=13;fontStyle=1;fontColor=#4A1C14;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="710" y="200" width="250" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Instalar y probar&#10;aplicación compatible" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D9EBF7;strokeColor=#1F5F8B;strokeWidth=2;fontSize=13;fontStyle=1;fontColor=#102A43;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="300" y="385" width="225" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Verificar integridad&#10;del paquete candidato" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D9EBF7;strokeColor=#1F5F8B;strokeWidth=2;fontSize=13;fontStyle=1;fontColor=#102A43;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="710" y="365" width="250" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Registrar fallo y ofrecer&#10;otra versión compatible" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F7E6E0;strokeColor=#8B3A2B;strokeWidth=2;fontSize=13;fontStyle=1;fontColor=#4A1C14;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="710" y="470" width="250" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="" style="endArrow=none;html=1;strokeColor=#1B2A4A;strokeWidth=2;fontFamily=Helvetica;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="endArrow=none;html=1;strokeColor=#1B2A4A;strokeWidth=2;fontFamily=Helvetica;" edge="1" parent="1" source="3" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 5;html=1;strokeColor=#1F5F8B;strokeWidth=1.8;fontSize=12;fontStyle=1;fontColor=#1F5F8B;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="4" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 5;html=1;strokeColor=#8B3A2B;strokeWidth=1.8;fontSize=12;fontStyle=1;fontColor=#8B3A2B;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="6" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="[no existe versión compatible]" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;fontStyle=2;fontColor=#8B3A2B;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="565" y="212" width="140" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 5;html=1;strokeColor=#1F5F8B;strokeWidth=1.8;fontSize=12;fontStyle=1;fontColor=#1F5F8B;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="7" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 5;html=1;strokeColor=#8B3A2B;strokeWidth=1.8;fontSize=12;fontStyle=1;fontColor=#8B3A2B;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="9" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="[falla apertura, función o rendimiento]" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;fontStyle=2;fontColor=#8B3A2B;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="545" y="482" width="180" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
